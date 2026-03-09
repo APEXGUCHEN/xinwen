@@ -12,7 +12,7 @@ export async function POST(request: Request) {
     }
     const { error: addError } = await resend.contacts.segments.add({
         email: email,
-        segmentId: process.env.RESEND_SEGMENT_ID!
+        segmentId: "98af98d8-06cd-46c8-a3d7-5bfa0e9d9f78"
     })
     if (addError) {
         return NextResponse.json({ error: addError.message }, { status: 500 })
